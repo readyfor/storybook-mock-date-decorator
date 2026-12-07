@@ -8,9 +8,8 @@
 <div align="center">
 
 [![styled with prettier](https://img.shields.io/badge/styled_with-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
-[![Github release version](https://img.shields.io/github/tag/bitttttten/storybook-mock-date-decorator.svg)](https://github.com/bitttttten/storybook-mock-date-decorator/releases)
-[![Commits since release](https://img.shields.io/github/commits-since/bitttttten/storybook-mock-date-decorator/v3.0.0.svg)](https://github.com/bitttttten/storybook-mock-date-decorator/compare/v3.0.0...main)
-[![npm release version](https://img.shields.io/npm/v/storybook-mock-date-decorator.svg)](https://www.npmjs.com/package/storybook-mock-date-decorator)
+[![Github release version](https://img.shields.io/github/v/tag/readyfor/storybook-mock-date-decorator?sort=semver)](https://github.com/readyfor/storybook-mock-date-decorator/tags)
+[![npm release version](https://img.shields.io/npm/v/@readyfor/storybook-mock-date-decorator.svg)](https://www.npmjs.com/package/@readyfor/storybook-mock-date-decorator)
 
 </div>
 
