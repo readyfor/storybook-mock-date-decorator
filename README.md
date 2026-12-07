@@ -16,13 +16,13 @@
 
 ## Install
 
-### For Storybook 10.0+
+### For Storybook 10 or 11
 
 ```sh
-npm i storybook-mock-date-decorator@4 -D
+npm i @readyfor/storybook-mock-date-decorator@1 -D
 ```
 
-### For Storybook 9.0+
+### For Storybook 9
 
 ```sh
 npm i storybook-mock-date-decorator@3 -D
@@ -34,6 +34,8 @@ npm i storybook-mock-date-decorator@3 -D
 npm i storybook-mock-date-decorator@2 -D
 ```
 
+**Note:** The commands for Storybook 9 and earlier install the upstream package `storybook-mock-date-decorator`, not `@readyfor/storybook-mock-date-decorator`.
+
 **Note:** If you're using Storybook 6, 7, or 8, you must use the `/legacy` import path. Please refer to the [v2.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md) for complete usage instructions.
 
 ## API
@@ -42,7 +44,7 @@ Once the decorator has been added to your storybook, you can configure the date 
 
 ## Usage
 
-### Storybook 10
+### Storybook 10 / 11
 
 Load the addon decorator:
 
@@ -53,7 +55,7 @@ export default {
   stories: [/* ... */],
   addons: [
     "@storybook/addon-docs",
-    "storybook-mock-date-decorator", // add this here
+    "@readyfor/storybook-mock-date-decorator", // add this here
   ]
 }
 ```
@@ -170,11 +172,11 @@ WithMockedDate.parameters = {
 
 ## Version Compatibility
 
-| Storybook Version | Package Version | Import Path                            | Documentation                                                                                    |
-| ----------------- | --------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| 10.0+             | `@4`            | `storybook-mock-date-decorator`        | This README                                                                                      |
-| 9.0+              | `@3`            | `storybook-mock-date-decorator`        | [v3.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v3.0.0/README.md) |
-| 8.x               | `@2`            | `storybook-mock-date-decorator/legacy` | [v2.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md) |
-| 6.x, 7.x          | `@2`            | `storybook-mock-date-decorator/legacy` | [v2.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md) |
+| Storybook Version | Package Version                             | Import Path                               | Documentation                                                                                    |
+| ----------------- | ------------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| 10.x, 11.x        | `@readyfor/storybook-mock-date-decorator@1` | `@readyfor/storybook-mock-date-decorator` | This README                                                                                      |
+| 9.x               | `storybook-mock-date-decorator@3`           | `storybook-mock-date-decorator`           | [v3.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v3.0.0/README.md) |
+| 8.x               | `storybook-mock-date-decorator@2`           | `storybook-mock-date-decorator/legacy`    | [v2.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md) |
+| 6.x, 7.x          | `storybook-mock-date-decorator@2`           | `storybook-mock-date-decorator/legacy`    | [v2.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md) |
 
 **Important:** For Storybook 6, 7, and 8, you must use the `/legacy` import path and follow the setup instructions in the [v2.x documentation](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md).
